@@ -1,0 +1,224 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    background-color: #fff8fc;
+    color: #333;
+}
+
+/* --- ENCABEZADO --- */
+header {
+    background: linear-gradient(to bottom right, #ff8dc7, #ffb6e1);
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+    background-size: cover;
+    background-position: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    margin: 5px 0 15px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 5px 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #fff0fa;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo {
+    width: 25%;
+    height: 25%;
+}
+
+/* --- SECCIONES GENERALES --- */
+.seccion {
+    padding: 60px 20px;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.seccion h2 {
+    color: #d64b8c;
+    margin-bottom: 25px;
+    font-size: 2em;
+}
+
+/* --- FONDOS DIFERENTES POR SECCIÓN --- */
+#inicio {
+    background: linear-gradient(to bottom right, #E6B8CC, #fff5fb);
+
+}
+
+#servicios {
+    background: linear-gradient(to bottom right, #CC8BA9, #ffe3f3);
+
+}
+
+#nosotras {
+    background: linear-gradient(to bottom right, #fce8ef, #ffd9e6);
+  
+}
+
+#galeria {
+    background: linear-gradient(to bottom right, #ffeef6, #ffd8eb);
+   
+}
+
+#contacto {
+    background: linear-gradient(to bottom right, #ffe0f0, #ffc8e1);
+
+}
+
+/* --- SERVICIOS --- */
+.servicios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    padding: 15px;
+    width: 300px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+/* ✅ Ajuste del tamaño de las imágenes */
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* recorta y mantiene proporción */
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Estilo de títulos y textos dentro de las tarjetas */
+.tarjeta h3 {
+    color: #d64b8c;
+    margin-bottom: 8px;
+    font-size: 1.2em;
+}
+
+.tarjeta p {
+    font-size: 0.95em;
+    color: #444;
+}
+
+/* --- NOSOTRAS --- */
+.biografias {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.bio {
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    text-align: left;
+}
+
+.bio img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ff8dc7;
+}
+
+.texto-bio h3 {
+    margin: 5px 0;
+    color: #d64b8c;
+}
+
+/* --- GALERÍA --- */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.galeria img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.2);
+}
+
+/* --- CONTACTO --- */
+.social {
+    margin-top: 20px;
+}
+
+.social a {
+    display: inline-block;
+    margin: 0 10px;
+    color: #d64b8c;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.social a:hover {
+    color: #ffb6e1;
+}
+
+.mapa iframe {
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+    background-color: #ff8dc7;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 0;
+    font-size: 0.9em;
+}
